@@ -1,8 +1,5 @@
-.App {
-  text-align: center;
-}
+/* Tailwind handles all styles — this file is intentionally empty */
 
-.App-logo {
   height: 40vmin;
   pointer-events: none;
 }
